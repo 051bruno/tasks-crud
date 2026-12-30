@@ -72,13 +72,13 @@ namespace MeuProjetoCrudAPI.Controllers
         // POST: api/Tasks
         [HttpPost]
         [SwaggerResponse((int)HttpStatusCode.Created, "Tarefa criada com sucesso.")]
-        [SwaggerResponse((int)HttpStatusCode.BadRequest, "Erro de par‚metros.")]
+        [SwaggerResponse((int)HttpStatusCode.BadRequest, "Erro de par√¢metros.")]
         [SwaggerResponse((int)HttpStatusCode.InternalServerError, "Erro de servidor.")]
         public async Task<ActionResult<TaskModel>> PostTaskModel(TaskModel taskModel)
         {
             if (taskModel == null || string.IsNullOrEmpty(taskModel.NomeTask) || string.IsNullOrEmpty(taskModel.DescricaoTask))
             {
-                return BadRequest(new { Error = true, ErrorMessage = "Campos obrigatÛrios n„o preenchidos." });
+                return BadRequest(new { Error = true, ErrorMessage = "Campos obrigat√≥rios n√£o preenchidos." });
             }
 
             try

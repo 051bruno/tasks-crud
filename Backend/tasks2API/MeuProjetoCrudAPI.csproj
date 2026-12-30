@@ -24,9 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="Tasks3Rn">
-      <HintPath>..\tasks3Rn\Tasks3Rn\obj\Debug\net8.0\Tasks3Rn.dll</HintPath>
-    </Reference>
+    <ProjectReference Include="..\tasks3Rn\Tasks3Rn\Tasks3Rn.csproj" />
   </ItemGroup>
 
 </Project>

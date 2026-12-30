@@ -1,14 +1,15 @@
-# Ignorar dependências e builds do Angular (frontend)
-Angular/MeuProjetoCrudAngular/node_modules/
-Angular/MeuProjetoCrudAngular/dist/
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
 
-# Ignorar builds e arquivos temporários do ASP.NET (backend)
-ASPNet/MeuProjetoCrudAPI/bin/
-ASPNet/MeuProjetoCrudAPI/obj/
-ASPNet/MeuProjetoCrudAPI/*.user
-ASPNet/MeuProjetoCrudAPI/*.suo
+# Angular
+node_modules/
+dist/
+.angular/
 
-# Outras exclusões gerais
+# Geral
 *.log
 *.tmp
-*.vs

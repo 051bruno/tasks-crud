@@ -14,7 +14,7 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 builder.Services.AddScoped<Tasks3Rn.Tasks.Tasks3Rn>();
 
 
-// Configurar CORS para permitir requisições externas
+// Configurar CORS para permitir requisiÃ§Ãµes externas
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll",
@@ -23,7 +23,7 @@ builder.Services.AddCors(options =>
                        .AllowAnyHeader());
 });
 
-// Configurar Autenticação e Autorização (se houver JWT ou Identity)
+// Configurar AutenticaÃ§Ã£o e AutorizaÃ§Ã£o (se houver JWT ou Identity)
 builder.Services.AddAuthentication().AddJwtBearer();
 builder.Services.AddAuthorization();
 
@@ -40,11 +40,11 @@ app.UseSwaggerUI();
 app.UseHttpsRedirection();
 app.UseCors("AllowAll");
 
-// Habilitar autenticação e autorização
+// Habilitar autenticaÃ§Ã£o e autorizaÃ§Ã£o
 app.UseAuthentication();
 app.UseAuthorization();
 
-// Aplicar migrações pendentes ao iniciar a aplicação
+// Aplicar migraÃ§Ãµes pendentes ao iniciar a aplicaÃ§Ã£o
 using (var scope = app.Services.CreateScope())
 {
     var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -54,16 +54,4 @@ using (var scope = app.Services.CreateScope())
 // Mapear controllers automaticamente
 app.MapControllers();
 
-// Endpoint de exemplo
-var summaries = new[]
-{
-    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-};
-
-
 app.Run();
-
-record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
-{
-    public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
-}
